@@ -1,0 +1,27 @@
+{
+  "name": "virtual_part1_docker",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aviralsinghal03/virtual-part1-docker.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/aviralsinghal03/virtual-part1-docker/issues"
+  },
+  "homepage": "https://github.com/aviralsinghal03/virtual-part1-docker#readme",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^5.2.1",
+    "redis": "^4.7.0"
+  }
+}
