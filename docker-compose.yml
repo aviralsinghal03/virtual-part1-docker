@@ -1,3 +1,5 @@
+# using docker compose to build containers out of different sub-projects 
+
 services:
   backend:
     build: ./backend
